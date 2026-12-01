@@ -1,0 +1,792 @@
+{
+  "schema": "supra-host-capabilities/v1",
+  "version": "1.0.0",
+  "documentationReviewedOn": "2026-11-21",
+  "classification": "public_product_documentation",
+  "runtimeProbePerformed": false,
+  "hostInstallationObserved": false,
+  "packageProvides": {
+    "genericProcedures": 8,
+    "capabilityRoutePlanner": true,
+    "capabilityDiscovery": false,
+    "globalMemoryApi": false,
+    "privateMemorySynchronization": false,
+    "newMcpServer": false,
+    "backgroundDaemon": false,
+    "uiRenderer": false,
+    "tvPairing": false
+  },
+  "statusVocabulary": {
+    "documented": [
+      "supported",
+      "conditional",
+      "unsupported",
+      "unknown"
+    ],
+    "observed": [
+      "not_checked",
+      "supported",
+      "unsupported",
+      "error"
+    ]
+  },
+  "interpretation": [
+    "Documented support never upgrades an unobserved session to observed support.",
+    "Every bundled observation is not_checked; record real session evidence only in its authorized private context.",
+    "The optional route planner accepts closed caller declarations; it does not validate those observations or grant authority."
+  ],
+  "sources": {
+    "O1": {
+      "publisher": "OpenAI",
+      "title": "Memories",
+      "url": "https://learn.chatgpt.com/docs/customization/memories",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "O2": {
+      "publisher": "OpenAI",
+      "title": "Connected apps in ChatGPT",
+      "url": "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "O3": {
+      "publisher": "OpenAI",
+      "title": "Add UI to your MCP server",
+      "url": "https://developers.openai.com/plugins/build/chatgpt-ui",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "O4": {
+      "publisher": "OpenAI",
+      "title": "Plugins reference",
+      "url": "https://developers.openai.com/plugins/reference",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "O5": {
+      "publisher": "OpenAI",
+      "title": "Plugins",
+      "url": "https://learn.chatgpt.com/docs/plugins",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C1": {
+      "publisher": "Anthropic",
+      "title": "Chat search and memory",
+      "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C2": {
+      "publisher": "Anthropic",
+      "title": "Claude Code memory",
+      "url": "https://code.claude.com/docs/en/memory",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C3": {
+      "publisher": "Anthropic",
+      "title": "Import and export memory",
+      "url": "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C4": {
+      "publisher": "Anthropic",
+      "title": "Model, effort and thinking",
+      "url": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C5": {
+      "publisher": "Anthropic",
+      "title": "Interactive connectors",
+      "url": "https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C6": {
+      "publisher": "Anthropic",
+      "title": "MCP Apps requirements",
+      "url": "https://claude.com/docs/connectors/building/mcp-apps/getting-started",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C7": {
+      "publisher": "Anthropic",
+      "title": "Artifacts",
+      "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C8": {
+      "publisher": "Anthropic",
+      "title": "Custom visuals",
+      "url": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C9": {
+      "publisher": "Anthropic",
+      "title": "Claude Code Remote Control",
+      "url": "https://code.claude.com/docs/en/remote-control",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C10": {
+      "publisher": "Anthropic",
+      "title": "Plugin structure",
+      "url": "https://claude.com/docs/plugins/build",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C11": {
+      "publisher": "Anthropic",
+      "title": "Plugin support by platform",
+      "url": "https://claude.com/docs/plugins/platform-support",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C12": {
+      "publisher": "Anthropic",
+      "title": "Plugin installation and connectors",
+      "url": "https://claude.com/docs/plugins/overview",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C13": {
+      "publisher": "Anthropic",
+      "title": "Agent Skills",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "C14": {
+      "publisher": "Anthropic",
+      "title": "Chat and Cowork unified",
+      "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "M1": {
+      "publisher": "MCP",
+      "title": "MCP Apps SDK",
+      "url": "https://apps.extensions.modelcontextprotocol.io/api/",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "M2": {
+      "publisher": "MCP",
+      "title": "App API",
+      "url": "https://apps.extensions.modelcontextprotocol.io/api/classes/app.App.html",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    },
+    "M3": {
+      "publisher": "MCP",
+      "title": "Host context",
+      "url": "https://apps.extensions.modelcontextprotocol.io/api/interfaces/app.McpUiHostContext.html",
+      "reviewedOn": "2026-11-21",
+      "evidenceKind": "official_documentation",
+      "accountObserved": false
+    }
+  },
+  "entries": [
+    {
+      "id": "openai-native-memory",
+      "capability": "native_memory",
+      "hosts": [
+        "chatgpt_web",
+        "chatgpt_work"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Mémoire du compte et de l’espace de travail selon les réglages ; aucun inventaire de mémoire n’est effectué par cette adaptation.",
+        "sourceIds": [
+          "O1"
+        ],
+        "conditions": [
+          "Compte, espace et réglages applicables"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "current_conversation_only"
+    },
+    {
+      "id": "codex-local-memory",
+      "capability": "native_memory",
+      "hosts": [
+        "codex_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "La mémoire locale de Codex est distincte de la mémoire ChatGPT ; conserver les règles obligatoires dans les instructions et documents du projet.",
+        "sourceIds": [
+          "O1"
+        ],
+        "conditions": [
+          "Environnement local et mécanismes effectivement exposés"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "current_conversation_only"
+    },
+    {
+      "id": "claude-cloud-memory",
+      "capability": "native_memory",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "La mémoire native peut servir au chat et à Cowork cloud ; mémoire de projet et mémoire du compte peuvent être combinées.",
+        "sourceIds": [
+          "C1"
+        ],
+        "conditions": [
+          "Réglages du compte, du projet, de l’organisation et de la conversation"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "current_conversation_only"
+    },
+    {
+      "id": "claude-local-cowork-memory",
+      "capability": "account_chat_memory",
+      "hosts": [
+        "claude_cowork_local"
+      ],
+      "documented": {
+        "status": "unsupported",
+        "claim": "La mémoire partagée du chat et de Cowork cloud n’est pas disponible dans une session Cowork exécutée localement.",
+        "sourceIds": [
+          "C1"
+        ],
+        "conditions": [
+          "La session est effectivement exécutée localement"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "current_conversation_only"
+    },
+    {
+      "id": "claude-code-memory",
+      "capability": "native_memory",
+      "hosts": [
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Instructions persistantes et mémoire automatique par dépôt ; les notes sont locales à la machine.",
+        "sourceIds": [
+          "C2"
+        ],
+        "conditions": [
+          "Réglages de mémoire, session et périmètre de dépôt"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "current_conversation_only"
+    },
+    {
+      "id": "openai-skills",
+      "capability": "skills",
+      "hosts": [
+        "chatgpt_web",
+        "chatgpt_work",
+        "chatgpt_mobile",
+        "codex_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Les composants de plugin utilisables dépendent du client et de la session ; les autorisations externes restent distinctes de l’installation.",
+        "sourceIds": [
+          "O5"
+        ],
+        "conditions": [
+          "Plugin présent et chargé dans cette session"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "read_provided_methods_in_conversation"
+    },
+    {
+      "id": "claude-skills",
+      "capability": "skills",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud",
+        "claude_cowork_local",
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Les skills fonctionnent dans les surfaces Claude ; agents et hooks ont un support plus restreint. Les skills API ont leur propre installation.",
+        "sourceIds": [
+          "C11",
+          "C13"
+        ],
+        "conditions": [
+          "Plugin installé et activé ; environnement d’exécution disponible si le script est requis"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "read_provided_methods_in_conversation"
+    },
+    {
+      "id": "openai-connected-tools",
+      "capability": "connected_tools",
+      "hosts": [
+        "chatgpt_web",
+        "chatgpt_work",
+        "chatgpt_mobile"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Une App offre ses propres outils dans les limites du compte connecté et de la surface ; installer un plugin ne remplace pas l’autorisation du fournisseur.",
+        "sourceIds": [
+          "O2",
+          "O5"
+        ],
+        "conditions": [
+          "Outil exposé, compte et permission correspondant à la demande"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "report_missing_tool_without_inventing_access"
+    },
+    {
+      "id": "claude-connected-tools",
+      "capability": "connected_tools",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud",
+        "claude_cowork_local",
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Les connecteurs embarqués doivent être ajoutés et connectés ; les serveurs locaux ne fonctionnent pas dans le chat.",
+        "sourceIds": [
+          "C10",
+          "C11",
+          "C12"
+        ],
+        "conditions": [
+          "Outil exposé et autorisé ; serveur compatible avec la surface"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "report_missing_tool_without_inventing_access"
+    },
+    {
+      "id": "openai-mcp-apps",
+      "capability": "mcp_apps",
+      "hosts": [
+        "chatgpt_web",
+        "chatgpt_work",
+        "chatgpt_mobile"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "MCP Apps est la base de l’UI ; les extensions OpenAI se détectent fonction par fonction, et l’outil reste utile sans UI.",
+        "sourceIds": [
+          "O3",
+          "O4",
+          "M1"
+        ],
+        "conditions": [
+          "Pont UI et fonction concernés effectivement disponibles"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "artifact_file_or_text"
+    },
+    {
+      "id": "claude-mcp-apps",
+      "capability": "mcp_apps",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud",
+        "claude_cowork_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Les connecteurs interactifs peuvent rendre des cartes dans une conversation ; les variantes de client et de déploiement imposent une vérification locale.",
+        "sourceIds": [
+          "C5",
+          "C6"
+        ],
+        "conditions": [
+          "Connecteur compatible, ajouté, autorisé et disponible sur ce client"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "artifact_file_or_text"
+    },
+    {
+      "id": "claude-code-mcp-apps",
+      "capability": "mcp_apps",
+      "hosts": [
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "unknown",
+        "claim": "Cette revue ne prouve pas un rendu MCP Apps dans le terminal Claude Code.",
+        "sourceIds": [
+          "C11"
+        ],
+        "conditions": [
+          "Vérifier une capacité de rendu explicitement exposée avant usage"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "file_or_text"
+    },
+    {
+      "id": "claude-enriched-mcp-ui",
+      "capability": "side_panel_entry_points_embedded_websites",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_cowork_cloud"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Panneau latéral, entrées directes et sites intégrés ont des conditions supplémentaires ; certaines fonctions exigent un serveur distant et un listing Verified.",
+        "sourceIds": [
+          "C5",
+          "C6"
+        ],
+        "conditions": [
+          "Déploiement du compte, surface, serveur et règles de distribution"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "inline_card_or_text"
+    },
+    {
+      "id": "claude-artifacts",
+      "capability": "artifacts",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud",
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Artifacts durables et modifiables ; leurs fonctions de connecteur, stockage et partage dépendent du plan, du client et des droits.",
+        "sourceIds": [
+          "C7"
+        ],
+        "conditions": [
+          "Création de fichiers/code activée et fonctions nécessaires autorisées"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "static_file_or_text"
+    },
+    {
+      "id": "claude-native-visuals",
+      "capability": "native_visuals",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_cowork_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Visualisations HTML natives éphémères ; enregistrer ou exporter le résultat lorsqu’une conservation est demandée.",
+        "sourceIds": [
+          "C8"
+        ],
+        "conditions": [
+          "Fonction bêta et client compatibles ; document daté du 22 avril 2026"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "table_diagram_or_text"
+    },
+    {
+      "id": "claude-mobile-native-visuals",
+      "capability": "native_visuals",
+      "hosts": [
+        "claude_chat_mobile"
+      ],
+      "documented": {
+        "status": "unsupported",
+        "claim": "La documentation dédiée indique que les custom visuals ne se rendent pas dans les apps iOS et Android ; cela ne décrit pas les cartes MCP Apps ni les Artifacts.",
+        "sourceIds": [
+          "C8"
+        ],
+        "conditions": [
+          "État documentaire revu ; ne pas confondre les trois formats"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "mcp_app_artifact_or_text"
+    },
+    {
+      "id": "claude-reasoning-controls",
+      "capability": "reasoning_effort",
+      "hosts": [
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Le choix du modèle et de l’effort appartient à l’hôte ; effort supérieur signifie plus de délai et de consommation.",
+        "sourceIds": [
+          "C4"
+        ],
+        "conditions": [
+          "Réglages proposés par le modèle, le compte et la politique d’organisation"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "verify_results_with_current_model"
+    },
+    {
+      "id": "global-memory-plugin-api",
+      "capability": "global_native_memory_api",
+      "hosts": [
+        "chatgpt_web",
+        "chatgpt_work",
+        "chatgpt_mobile",
+        "codex_local",
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud",
+        "claude_cowork_local",
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "unknown",
+        "claim": "Les sources revues n’établissent aucune API générale donnant à ce paquet toute la mémoire privée de l’hôte.",
+        "sourceIds": [
+          "O1",
+          "O4",
+          "C1",
+          "M2"
+        ],
+        "conditions": [
+          "Ne jamais inférer cet accès de la présence d’un plugin"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "current_authorized_context_only"
+    },
+    {
+      "id": "native-followup",
+      "capability": "native_scheduler",
+      "hosts": [
+        "chatgpt_web",
+        "chatgpt_work",
+        "chatgpt_mobile",
+        "codex_local",
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud",
+        "claude_cowork_local",
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "unknown",
+        "claim": "Aucun ordonnanceur de compte n’a été inventorié ou testé dans cette adaptation. Il doit être explicitement exposé pour créer un suivi réel.",
+        "sourceIds": [],
+        "conditions": [
+          "Outil existant, autorisation dans la demande et confirmation de création"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "manual_next_step_no_automation"
+    },
+    {
+      "id": "television-control",
+      "capability": "tv_phone_pairing",
+      "hosts": [
+        "chatgpt_web",
+        "chatgpt_work",
+        "chatgpt_mobile",
+        "codex_local",
+        "claude_chat_web",
+        "claude_chat_desktop",
+        "claude_chat_mobile",
+        "claude_cowork_cloud",
+        "claude_cowork_local",
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "unknown",
+        "claim": "Aucun pilotage natif de télévision par ce paquet n’est établi. Un plein écran ne prouve pas un appairage.",
+        "sourceIds": [],
+        "conditions": [
+          "Développement et recette séparés nécessaires"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "selected_content_for_user_managed_projection"
+    },
+    {
+      "id": "claude-code-remote-control",
+      "capability": "code_session_remote_control",
+      "hosts": [
+        "claude_code_local"
+      ],
+      "documented": {
+        "status": "conditional",
+        "claim": "Une session Code locale peut être poursuivie sur le mobile ou le web ; ce n’est pas une télécommande de TV.",
+        "sourceIds": [
+          "C9"
+        ],
+        "conditions": [
+          "Compte admissible, autorisations, ordinateur et processus local actifs"
+        ]
+      },
+      "observed": {
+        "status": "not_checked",
+        "checkedAt": null,
+        "surface": null,
+        "evidence": null
+      },
+      "fallback": "manual_local_session"
+    }
+  ]
+}

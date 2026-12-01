@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Nicolas Alonso"
+  },
+  "description": "Assistant pour organiser son quotidien, comprendre des documents, préparer des messages et comparer des options, dans la langue choisie avec les outils autorisés de son propre compte.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Aide-moi à organiser ma journée à partir de ce que j'ai à faire.",
+          "Explique ce document simplement et relève les points à vérifier.",
+          "Aide-moi à comparer deux possibilités avec la méthode SUPRA."
+        ],
+        "developerName": "Nicolas Alonso",
+        "displayName": "HÉLÈNE CONNECT",
+        "longDescription": "HÉLÈNE CONNECT aide à organiser son quotidien, comprendre les documents fournis, préparer des messages et comparer des options. La langue et la forme d’adresse suivent le choix de la personne ; le français est seulement le défaut. Le nom du produit ne présume pas du prénom de la personne. Cinq compétences en français apportent des méthodes structurées, des références et des calculateurs Python facultatifs. Les fonctions essentielles se déroulent en conversation. Les scripts exigent un interpréteur disponible ; ils ne contactent aucun service externe. Les rappels, les envois, les connexions, la mémoire durable et les interfaces interactives utilisent uniquement les outils effectivement présents et autorisés du compte courant. Ce paquet ne fournit pas de serveur MCP, de widget natif ou de connexion préconfigurée. Aucun profil personnel ni historique privé n’est préchargé. Le téléchargement, la création d’une copie personnelle, son installation et sa sélection dans une conversation sont des étapes distinctes. La disponibilité d’un parcours d’installation dépend des fonctions du compte et de son environnement. Un dossier NOVA ERA partagé présente la vision, 22 branches du projet, leurs derniers états datés et un lien vers la version publiée. Il ne donne accès à aucun dossier personnel.",
+        "shortDescription": "Ton assistant, à ton rythme",
+        "websiteURL": "https://nova-era-plugins.nicolas-alonsof84.chatgpt.site/helene/",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "supportURL": "https://nova-era-plugins.nicolas-alonsof84.chatgpt.site/helene/#aide"
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Version 1.11.0 : langue et forme d’adresse choisies dans les cinq compétences, profil facultatif, compte et permissions propres à la personne, retrait explicite, distribution Claude par marketplace. Aucun compte préconnecté ni mémoire privée partagée."
+      },
+      "review": {
+        "prompts": [
+          "Aide-moi à organiser ma journée à partir de ce que j'ai à faire.",
+          "Explique ce document simplement et relève les points à vérifier.",
+          "Aide-moi à comparer deux possibilités avec la méthode SUPRA."
+        ]
+      },
+      "onboardingSkill": "./skills/helene-connect/SKILL.md"
+    }
+  },
+  "keywords": [
+    "assistant",
+    "organisation",
+    "documents",
+    "supra",
+    "français"
+  ],
+  "name": "helene-connect",
+  "version": "1.11.0"
+}

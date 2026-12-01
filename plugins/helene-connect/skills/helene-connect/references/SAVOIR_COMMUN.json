@@ -1,0 +1,358 @@
+{
+  "schema": "supra-knowhow-common/v1",
+  "version": "1.0.0",
+  "classification": "generic_procedures_only",
+  "reuse": "internal_system_reuse",
+  "execution": "consultative_procedures_only",
+  "methods": [
+    {
+      "id": "evidence.qualify",
+      "version": "1.0.0",
+      "title": "Qualifier une source avant de l'utiliser",
+      "originModules": [
+        "supra-knowhow",
+        "dossier-intake"
+      ],
+      "sourceMethodIds": [
+        "evidence.qualify"
+      ],
+      "procedure": [
+        "Dans l'espace autorisé du destinataire, distinguer le document original, son extrait et la déclaration d'une personne.",
+        "Associer à chaque fait sa source, sa date et la portée de la lecture effectivement réalisée.",
+        "Signaler les références ou observations manquantes avant de conclure."
+      ],
+      "validityConditions": [
+        "Les sources utilisées localement sont accessibles et autorisées pour la demande."
+      ],
+      "limits": [
+        "Une référence ou une empreinte déclarée ne prouve pas la vérité du contenu ni l'intégrité d'octets absents.",
+        "Cette procédure portable ne lit aucun document et ne qualifie pas seule son contenu."
+      ],
+      "ownerModule": "supra-knowhow",
+      "inputs": [
+        "Sources et faits autorisés dans l’espace local"
+      ],
+      "outputs": [
+        "Qualification de lecture",
+        "Lacunes de provenance"
+      ],
+      "dependencies": [],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    },
+    {
+      "id": "evidence.reconcile",
+      "version": "1.0.0",
+      "title": "Conserver les divergences et leur provenance",
+      "originModules": [
+        "supra-knowhow",
+        "dossier-model"
+      ],
+      "sourceMethodIds": [
+        "evidence.reconcile"
+      ],
+      "procedure": [
+        "Regrouper localement les valeurs qui décrivent réellement le même champ, la même unité et la même période.",
+        "Présenter séparément les variantes avec leurs sources et dates.",
+        "Distinguer une correction documentée, une version plus récente et une contradiction non résolue."
+      ],
+      "validityConditions": [
+        "La correspondance des champs, unités et périodes a été examinée."
+      ],
+      "limits": [
+        "Une comparaison textuelle ne couvre pas toutes les contradictions de sens.",
+        "La présence d'une valeur plus récente ne suffit pas à la rendre vraie."
+      ],
+      "ownerModule": "supra-knowhow",
+      "inputs": [
+        "Faits qualifiés",
+        "Champs, unités et périodes"
+      ],
+      "outputs": [
+        "Variantes conservées",
+        "Contradictions non résolues"
+      ],
+      "dependencies": [
+        "evidence.qualify"
+      ],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    },
+    {
+      "id": "dossier.prepare",
+      "version": "1.0.0",
+      "title": "Rendre un dossier compréhensible et actionnable",
+      "originModules": [
+        "supra-knowhow",
+        "dossier-model"
+      ],
+      "sourceMethodIds": [
+        "dossier.prepare"
+      ],
+      "procedure": [
+        "Exprimer localement l'objectif puis le dernier changement confirmé.",
+        "Séparer les faits sourcés, les inconnues et les éléments encore nécessaires.",
+        "Proposer une prochaine étape concrète, avec son responsable existant et sa condition de réalisation.",
+        "Conserver les détails et les sources accessibles à la demande."
+      ],
+      "validityConditions": [
+        "Un seul objectif de travail et son périmètre sont identifiés."
+      ],
+      "limits": [
+        "Une proposition de travail n'est ni une décision professionnelle ni une action exécutée.",
+        "Les données du dossier restent dans l'espace du destinataire ; elles ne font pas partie de cette méthode."
+      ],
+      "ownerModule": "supra-knowhow",
+      "inputs": [
+        "Objectif local",
+        "Faits et contraintes qualifiés"
+      ],
+      "outputs": [
+        "Synthèse sourcée",
+        "Manquants",
+        "Prochaine étape"
+      ],
+      "dependencies": [
+        "evidence.qualify",
+        "evidence.reconcile"
+      ],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    },
+    {
+      "id": "scenario.budget",
+      "version": "1.0.0",
+      "title": "Comparer des hypothèses arithmétiques explicites",
+      "originModules": [
+        "supra-knowhow",
+        "scenario-comparison"
+      ],
+      "sourceMethodIds": [
+        "scenario.budget"
+      ],
+      "procedure": [
+        "Déclarer localement les hypothèses, unités, devise et composantes incluses.",
+        "Afficher la formule employée et comparer les mêmes grandeurs dans chaque option.",
+        "Nommer les taxes, frais ou contraintes non renseignés et conserver le résultat comme hypothèse."
+      ],
+      "validityConditions": [
+        "Les valeurs sont finies et les unités compatibles ; le calculateur effectivement utilisé est identifié."
+      ],
+      "limits": [
+        "Cette capsule décrit une méthode et n'exécute aucun calcul.",
+        "Un résultat arithmétique n'est pas une prévision ni la preuve d'un revenu ou d'une économie réelle."
+      ],
+      "ownerModule": "supra-knowhow",
+      "inputs": [
+        "Hypothèses locales de quantité et coût",
+        "Unités et devise"
+      ],
+      "outputs": [
+        "Formule explicite",
+        "Options comparables",
+        "Limites du calcul"
+      ],
+      "dependencies": [],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    },
+    {
+      "id": "research.prepare",
+      "version": "1.0.0",
+      "title": "Préparer une recherche avec des termes publics",
+      "originModules": [
+        "supra-knowhow",
+        "research-preparation"
+      ],
+      "sourceMethodIds": [
+        "research.prepare"
+      ],
+      "procedure": [
+        "Définir la question utile et les critères de source avant une recherche.",
+        "N'utiliser dans les requêtes destinées à sortir de l'espace privé que des termes publics nécessaires.",
+        "Distinguer une requête préparée, une recherche effectuée, une source lue et un interlocuteur réellement contacté."
+      ],
+      "validityConditions": [
+        "Chaque transmission éventuelle est autorisée dans le contexte propre au destinataire."
+      ],
+      "limits": [
+        "Retirer des noms ne rend pas automatiquement un récit partageable.",
+        "Cette méthode n'effectue aucune recherche ni aucun contact."
+      ],
+      "ownerModule": "supra-knowhow",
+      "inputs": [
+        "Question et termes publics nécessaires"
+      ],
+      "outputs": [
+        "Critères de recherche",
+        "Requêtes préparées"
+      ],
+      "dependencies": [],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    },
+    {
+      "id": "knowledge.prepare",
+      "version": "1.0.0",
+      "title": "Proposer un savoir-faire générique réutilisable",
+      "originModules": [
+        "supra-knowhow",
+        "cumulative"
+      ],
+      "sourceMethodIds": [
+        "knowledge.prepare",
+        "cumulative.prepare"
+      ],
+      "procedure": [
+        "Formuler une règle de méthode indépendante des personnes et des dossiers, avec conditions et limites.",
+        "Garder les sources privées et les preuves détaillées chez leur propriétaire ; ne pas les joindre à la méthode commune.",
+        "Faire examiner la procédure et ses contre-exemples synthétiques avant une version du catalogue commun.",
+        "Le destinataire vérifie la version, la compatibilité et l'utilité dans son propre contexte avant toute adoption autorisée."
+      ],
+      "validityConditions": [
+        "La contribution est générique et revue ; aucun extrait ou résumé de dossier personnel n'est transféré."
+      ],
+      "limits": [
+        "Le présent transport accepte uniquement des méthodes déjà inscrites dans le catalogue local exact.",
+        "Il ne transforme pas du texte privé en texte anonyme et ne certifie pas une contribution nouvelle.",
+        "Une réception ne modifie ni mémoire canonique, ni poids de modèle, ni permissions."
+      ],
+      "ownerModule": "supra-knowhow",
+      "inputs": [
+        "Procédure générique à examiner localement",
+        "Conditions et limites"
+      ],
+      "outputs": [
+        "Contribution candidate pour revue"
+      ],
+      "dependencies": [
+        "evidence.qualify",
+        "delivery.verify"
+      ],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    },
+    {
+      "id": "interaction.draft_preserve",
+      "version": "1.0.0",
+      "title": "Préserver une intention pendant la navigation",
+      "originModules": [
+        "interactive-atelier",
+        "interactive-dossier"
+      ],
+      "sourceMethodIds": [
+        "interaction.draft_preserve"
+      ],
+      "procedure": [
+        "Conserver localement le texte exact, ses paragraphes et les choix du formulaire lorsqu'une vue change.",
+        "Distinguer l'intention modifiable et les références de contexte jointes explicitement.",
+        "Déclencher une transmission seulement par l'action prévue, puis distinguer transmission, réception et résultat."
+      ],
+      "validityConditions": [
+        "Le comportement est vérifié dans la version de l'interface effectivement utilisée."
+      ],
+      "limits": [
+        "Un test de composant ne prouve pas le comportement sur tous les appareils.",
+        "Cette procédure ne transmet aucun brouillon et n'ajoute aucun accès à celui d'un autre utilisateur."
+      ],
+      "ownerModule": "interactive-atelier",
+      "inputs": [
+        "Brouillon et choix conservés localement"
+      ],
+      "outputs": [
+        "Intention modifiable préservée",
+        "État de transmission distinct"
+      ],
+      "dependencies": [],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    },
+    {
+      "id": "delivery.verify",
+      "version": "1.0.0",
+      "title": "Vérifier une livraison à son niveau réel",
+      "originModules": [
+        "delivery",
+        "evidence-qualification"
+      ],
+      "sourceMethodIds": [
+        "delivery.verify"
+      ],
+      "procedure": [
+        "Identifier la version exacte, le propriétaire, le périmètre autorisé et le résultat attendu.",
+        "Préserver l'existant et contrôler le comportement effectivement modifié.",
+        "Relire le résultat conservé puis décrire séparément préparation, tests, publication, installation et usage observé.",
+        "Conserver le reçu et la possibilité de retour dans le circuit du propriétaire."
+      ],
+      "validityConditions": [
+        "Les preuves portent sur la bonne version et la surface concernée."
+      ],
+      "limits": [
+        "Une archive ou un accusé de réception n'est pas une installation ni une validation utilisateur.",
+        "La méthode commune n'accorde aucune autorité de déploiement."
+      ],
+      "ownerModule": "delivery",
+      "inputs": [
+        "Version et périmètre exacts",
+        "Preuves du résultat"
+      ],
+      "outputs": [
+        "Niveau de livraison établi",
+        "Reçu dans le circuit du propriétaire"
+      ],
+      "dependencies": [
+        "evidence.qualify"
+      ],
+      "compatibility": [
+        "Procédure portable consultative ; exécution par les outils propres au destinataire seulement si disponibles et autorisés."
+      ],
+      "verification": {
+        "level": "generic_procedure_review",
+        "runtimeExecutionProved": false,
+        "sourceEvidenceLocation": "retained_by_origin_owner_not_transferred"
+      }
+    }
+  ]
+}

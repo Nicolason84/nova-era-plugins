@@ -1,0 +1,13 @@
+{
+  "name": "nova-era-plugins",
+  "owner": {
+    "name": "NOVA ERA"
+  },
+  "plugins": [
+    {
+      "name": "helene-connect",
+      "source": "./plugins/helene-connect",
+      "description": "Organisation, documents, messages et décisions avec les outils de votre propre compte."
+    }
+  ]
+}
