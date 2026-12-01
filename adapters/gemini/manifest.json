@@ -1,0 +1,14 @@
+{
+  "name": "helene-connect",
+  "description": "Organiser votre quotidien, comprendre un document et préparer un message dans votre langue, avec les données et autorisations de votre propre compte. Adaptation conversationnelle Hélène Connect 1.11.1-g2.",
+  "version": "1.11.1-g2",
+  "core_commit": "5baec2f56932e67c124f20c5004a68a22eec2c54",
+  "sha256": "f20969e552d90d5dec89fa1dd8c33061c310720722204023e94354ea3966b350",
+  "bytes": 9122,
+  "files": 0,
+  "external_accounts_tested": false,
+  "share_url": "https://gemini.google.com/customize/skills/d/1UrpcZpR782ObGJfsVAoiOT09mwtcEET6",
+  "status": "owner_recipe_verified_external_account_pending",
+  "shared_export_sha256": "a37eb81d2b1ad19e00950b1f303f91b7534ff4ba3a3a3b4ca712f95091efbc1f",
+  "shared_export_bytes": 9523
+}

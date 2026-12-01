@@ -35,3 +35,7 @@ La publication du dépôt, l’ajout dans un compte, le chargement du plugin et 
 
 
 Le correctif 1.11.1 aligne la version indiquée par la compétence chargée et ses références courantes. Les dates et versions historiques restent identifiées comme telles.
+
+## Gemini
+
+Une adaptation conversationnelle partageable est disponible : [Hélène dans Gemini](https://gemini.google.com/customize/skills/d/1UrpcZpR782ObGJfsVAoiOT09mwtcEET6). Le [dossier Gemini](adapters/gemini/README.md) précise son périmètre et les limites de la recette. Utiliser son propre compte ; aucun ZIP ou long prompt à manipuler.
