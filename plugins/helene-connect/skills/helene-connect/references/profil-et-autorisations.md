@@ -1,6 +1,6 @@
 # Contexte choisi, compte personnel et retrait
 
-Contrat commun aux cinq compétences HÉLÈNE CONNECT, édition 1.11.0.
+Contrat commun aux cinq compétences HÉLÈNE CONNECT, édition 1.11.1.
 
 ## Partir du choix de la personne
 

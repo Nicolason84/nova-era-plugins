@@ -1,6 +1,6 @@
 # HÉLÈNE CONNECT — utiliser le bon parcours
 
-Édition publique **1.11.0**, 1er décembre 2026. Les cinq compétences restent regroupées dans `skills/`. Elles suivent la langue et la forme d’adresse choisies ; le français est le défaut. Les quatre scripts Python facultatifs utilisent seulement la bibliothèque standard. Aucun serveur MCP, compte préconnecté ou service d’arrière-plan n’est ajouté.
+Édition publique **1.11.1**, 1er décembre 2026. Les cinq compétences restent regroupées dans `skills/`. Elles suivent la langue et la forme d’adresse choisies ; le français est le défaut. Les quatre scripts Python facultatifs utilisent seulement la bibliothèque standard. Aucun serveur MCP, compte préconnecté ou service d’arrière-plan n’est ajouté.
 
 ## Choisir sa plateforme
 

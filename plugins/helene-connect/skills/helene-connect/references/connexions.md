@@ -2,7 +2,7 @@
 
 ## Principe
 
-HÉLÈNE CONNECT 1.10.0 fournit des instructions, des références et des calculateurs facultatifs. Il ne provisionne ni serveur, ni coffre, ni synchronisation, ni outil MCP. Il n'embarque aucune clé, aucun identifiant de compte, aucune adresse de service privé ni liaison aux apps de l'auteur du paquet.
+HÉLÈNE CONNECT 1.11.1 fournit des instructions, des références et des calculateurs facultatifs. Il ne provisionne ni serveur, ni coffre, ni synchronisation, ni outil MCP. Il n'embarque aucune clé, aucun identifiant de compte, aucune adresse de service privé ni liaison aux apps de l'auteur du paquet.
 
 Le raisonnement conversationnel reste celui du modèle réellement utilisé par l’hôte. La méthode SUPRA structure le travail ; elle ne démontre aucun appel à SuperModel, X10, SHERPA, PRISM, MOTHER ou à une autre IA.
 

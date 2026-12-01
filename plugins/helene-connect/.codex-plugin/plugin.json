@@ -28,12 +28,12 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Version 1.11.0 : langue et forme d’adresse choisies dans les cinq compétences, profil facultatif, compte et permissions propres à la personne, retrait explicite, distribution Claude par marketplace. Aucun compte préconnecté ni mémoire privée partagée."
+        "release_notes": "Version 1.11.1 : corrige les mentions actives de version dans la compétence chargée et les références courantes ; distingue explicitement exemples et provenances historiques. Aucun changement des scripts, connexions ou autorisations."
       }
     }
   },
   "name": "helene-connect",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "description": "Assistant pour organiser son quotidien, comprendre des documents, préparer des messages et comparer des options, dans la langue choisie avec les outils autorisés de son propre compte.",
   "author": {
     "name": "Nicolas Alonso"

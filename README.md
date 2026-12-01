@@ -24,7 +24,7 @@ Les connexions, rappels, envois et sauvegardes demandent les outils disponibles 
 
 ## Version et formats
 
-La version **1.11.0** reprend les cinq compétences de la version 1.10.0, corrige une prescription contradictoire de langue et précise le contexte facultatif, le compte personnel, les autorisations et leur retrait. Les quatre scripts de calcul et de contrôle restent inchangés. Pour Claude, le parcours public est l’ajout de marketplace indiqué ci-dessus ; il ne nécessite pas de télécharger un ZIP.
+La version **1.11.1** reprend les cinq compétences de la version 1.10.0, corrige une prescription contradictoire de langue et précise le contexte facultatif, le compte personnel, les autorisations et leur retrait. Les quatre scripts de calcul et de contrôle restent inchangés. Pour Claude, le parcours public est l’ajout de marketplace indiqué ci-dessus ; il ne nécessite pas de télécharger un ZIP.
 
 La publication du dépôt, l’ajout dans un compte, le chargement du plugin et son utilisation sont des étapes distinctes. Les parcours ChatGPT et Gemini sont présentés sur la page de démarrage avec leur état réel. Aucune inscription dans un annuaire officiel ni installation dans le compte d’une autre personne n’est déduite de ce dépôt.
 
@@ -33,3 +33,5 @@ La publication du dépôt, l’ajout dans un compte, le chargement du plugin et 
 - [Marketplaces Claude](https://code.claude.com/docs/en/plugins/create-marketplace)
 - [Structure des plugins Claude](https://claude.com/docs/plugins/build)
 
+
+Le correctif 1.11.1 aligne la version indiquée par la compétence chargée et ses références courantes. Les dates et versions historiques restent identifiées comme telles.

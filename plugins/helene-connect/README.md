@@ -1,6 +1,8 @@
-# HÉLÈNE CONNECT — édition publique 1.11.0
+# HÉLÈNE CONNECT — édition publique 1.11.1
 
-Cette édition reprend le paquet 1.10.0 et ses cinq compétences. Elle clarifie la langue et la forme d’adresse choisies, le contexte facultatif et le retrait des autorisations. Pour Claude, suivre le parcours marketplace du [dépôt public](https://github.com/Nicolason84/nova-era-plugins) ; aucun ZIP n’est requis pour ce parcours. Les formats actuels sont décrits dans [PORTABILITE.md](PORTABILITE.md). Les sections historiques ci-dessous conservent leur date et ne prouvent aucun usage dans un compte destinataire.
+Cette édition reprend le paquet 1.10.0 et ses cinq compétences. Le correctif 1.11.1 aligne les mentions actives de version et distingue les provenances historiques de la version chargée. Elle clarifie la langue et la forme d’adresse choisies, le contexte facultatif et le retrait des autorisations. Pour Claude, suivre le parcours marketplace du [dépôt public](https://github.com/Nicolason84/nova-era-plugins) ; aucun ZIP n’est requis pour ce parcours. Les formats actuels sont décrits dans [PORTABILITE.md](PORTABILITE.md). Les sections historiques ci-dessous conservent leur date et ne prouvent aucun usage dans un compte destinataire.
+
+> Archive documentaire : les paragraphes ci-dessous décrivent la version historique 1.10.0. Ils ne donnent pas la version actuellement chargée.
 
 # HÉLÈNE CONNECT
 

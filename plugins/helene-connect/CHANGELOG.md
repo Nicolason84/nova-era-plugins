@@ -1,5 +1,12 @@
 # Historique
 
+## 1.11.1 — 1er décembre 2026
+
+- Corrige le titre de la compétence principale et la version active décrite dans la référence des connexions.
+- Aligne les manifests et les documents courants sur 1.11.1.
+- Identifie explicitement la version d’exemple des retours et la provenance historique du contexte confirmé.
+- Conserve les dates, les entrées historiques, les scripts et le catalogue générique sans modification.
+
 ## 1.11.0 — 1er décembre 2026
 
 - Corrige la prescription contradictoire du français et du tutoiement.

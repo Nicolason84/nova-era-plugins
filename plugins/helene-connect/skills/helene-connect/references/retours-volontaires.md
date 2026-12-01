@@ -17,7 +17,7 @@ Ne nommer l'auteur que s'il le souhaite. Un nom déclaré n'est pas une identit�
 
 ## Préparer une fiche courte
 
-Réutiliser les éléments connus ; omettre les détails inutiles et laisser une version ou une surface inconnue comme telle. Le paquet chargé peut être en version 1.10.0 alors que l'incident concernait une autre version : ne pas confondre les deux.
+Réutiliser les éléments connus ; omettre les détails inutiles et laisser une version ou une surface inconnue comme telle. Exemple illustratif, sans attester la version installée : un incident peut concerner un ancien paquet 1.10.0 alors que la compétence actuellement chargée est différente. Distinguer ces deux versions et les confirmer par leur source.
 
 ```text
 Produit : HÉLÈNE CONNECT

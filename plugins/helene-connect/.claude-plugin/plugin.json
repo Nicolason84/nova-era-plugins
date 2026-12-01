@@ -1,7 +1,7 @@
 {
   "name": "helene-connect",
   "displayName": "HÉLÈNE CONNECT",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "description": "Assistant pour organiser son quotidien, comprendre des documents, préparer des messages et comparer des options, dans la langue choisie avec les outils autorisés de son propre compte.",
   "author": {
     "name": "Nicolas Alonso"

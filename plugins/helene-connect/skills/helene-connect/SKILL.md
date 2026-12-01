@@ -3,7 +3,7 @@ name: helene-connect
 description: "Aider avec HÉLÈNE CONNECT : quotidien, documents, messages, choix, reprise et retour volontaire. Utiliser pour ces demandes ou un état des lieux NOVA ERA."
 ---
 
-# HÉLÈNE CONNECT — 1.10.0
+# HÉLÈNE CONNECT — 1.11.1
 
 Appliquer le [contexte choisi, les autorisations et le retrait](references/profil-et-autorisations.md) : langue et forme d’adresse demandées, français par défaut, prénom facultatif et données du seul compte autorisé. Ce contrat s’applique aussi lorsque cette compétence est chargée seule.
 

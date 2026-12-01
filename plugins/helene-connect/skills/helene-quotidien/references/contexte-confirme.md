@@ -6,7 +6,7 @@ Cette référence décrit le paquet HÉLÈNE CONNECT. Elle ne contient aucun pro
 
 Le manifeste décrit cinq compétences en français : accueil et continuité, organisation, documents et rédaction, quotidien et projets, comparaison avec la méthode SUPRA. Le paquet portable contient des instructions, références et scripts Python facultatifs. Il ne fournit aucun serveur MCP, connexion à un compte, historique personnel, tâche programmée ni interface intégrée à lui seul.
 
-Source : `plugin.json` et les composants de la version 1.10.0, préparée le 28 novembre 2026. Cette date identifie la préparation du paquet ; elle ne prouve ni publication, ni installation, ni usage dans le compte actuel.
+Provenance historique : `plugin.json` et les composants de la version 1.10.0, préparée le 28 novembre 2026. Cette date identifie la préparation du paquet ; elle ne prouve ni publication, ni installation, ni usage dans le compte actuel. Ce numéro décrit la source de cette fiche, pas la version du composant chargé aujourd’hui. Pour cette dernière, lire le titre de la compétence chargée et son manifeste ; signaler toute divergence.
 
 HÉLÈNE CONNECT est un nom de produit. Ne pas déduire le prénom, la biographie, les besoins ou les droits de la personne à partir de ce nom. Ne pas attendre de dossier envoyé par l'auteur du paquet pour commencer l'aide.
 
